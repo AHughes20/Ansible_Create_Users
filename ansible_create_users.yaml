@@ -1,0 +1,22 @@
+---
+- name: Creating Users
+  hosts: rhel_hosts
+  become: yes
+  tasks:
+    - name: adding new user
+      ansible.builtin.user:
+        create_home: true
+        append: true
+        groups: wheel
+        name: frank
+        password: frank
+
+    - name: adding new user
+      ansible.builtin.user:
+        create_home: true
+        append: true
+        groups: wheel
+        name: regina
+        password: regina
+
+

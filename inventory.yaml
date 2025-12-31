@@ -1,0 +1,9 @@
+[rhel_hosts]
+rhel8 ansible_host=10.10.0.50
+rhel9 ansible_host=10.10.0.15
+
+[rhel_hosts:vars]
+ansible_user=falkor
+ansible_password=password
+ansible_become=yes
+ansible_become_pass=password
